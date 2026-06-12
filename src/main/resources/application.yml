@@ -1,0 +1,23 @@
+server: 
+  port: 8080 
+  
+spring: 
+  datasource: 
+    url: jdbc:postgresql://localhost:5432/auth2_db 
+    username: samucael 
+    password: 2784 
+  jpa: 
+    hibernate: 
+      ddl-auto: validate 
+    show-sql: false 
+    properties: 
+      hibernate: 
+        format_sql: true 
+
+  
+app: 
+  jwt: 
+    secret: ${JWT_SECRET:troque-esta-chave-em-producao-com-no-minimo-32-bytes!} 
+    expiracao-ms: 86400000  # 24 horas 
+  cors: 
+    allowed-origins: http://localhost:5173
